@@ -1,0 +1,8 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 55, "column": 0}, "map": {"version":3,"sources":["file:///D:/open-nof1.ai/lib/prisma.ts"],"sourcesContent":["import { PrismaClient } from \"@prisma/client\";\r\n\r\nexport const prisma = new PrismaClient({\r\n  datasources: {\r\n    db: {\r\n      url: process.env.DATABASE_URL\r\n    }\r\n  }\r\n});\r\n"],"names":[],"mappings":";;;;AAAA;;AAEO,MAAM,SAAS,IAAI,6IAAY,CAAC;IACrC,aAAa;QACX,IAAI;YACF,KAAK,QAAQ,GAAG,CAAC,YAAY;QAC/B;IACF;AACF","debugId":null}},
+    {"offset": {"line": 72, "column": 0}, "map": {"version":3,"sources":["file:///D:/open-nof1.ai/app/api/model/chat/route.ts"],"sourcesContent":["import { NextRequest, NextResponse } from \"next/server\";\r\nimport { prisma } from \"@/lib/prisma\";\r\nimport { ModelType } from \"@prisma/client\";\r\n\r\nexport const GET = async (request: NextRequest) => {\r\n  const chat = await prisma.chat.findMany({\r\n    where: {\r\n      model: ModelType.Deepseek,\r\n    },\r\n    take: 10,\r\n    orderBy: {\r\n      createdAt: \"desc\",\r\n    },\r\n    include: {\r\n      tradings: {\r\n        take: 10,\r\n        orderBy: {\r\n          createdAt: \"desc\",\r\n        },\r\n      },\r\n    },\r\n  });\r\n\r\n  return NextResponse.json({\r\n    data: chat,\r\n  });\r\n};\r\n"],"names":[],"mappings":";;;;AAAA;AACA;AACA;;;;AAEO,MAAM,MAAM,OAAO;IACxB,MAAM,OAAO,MAAM,yHAAM,CAAC,IAAI,CAAC,QAAQ,CAAC;QACtC,OAAO;YACL,OAAO,0IAAS,CAAC,QAAQ;QAC3B;QACA,MAAM;QACN,SAAS;YACP,WAAW;QACb;QACA,SAAS;YACP,UAAU;gBACR,MAAM;gBACN,SAAS;oBACP,WAAW;gBACb;YACF;QACF;IACF;IAEA,OAAO,gJAAY,CAAC,IAAI,CAAC;QACvB,MAAM;IACR;AACF","debugId":null}}]
+}

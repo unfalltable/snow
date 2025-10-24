@@ -1,0 +1,3 @@
+{
+  "/api/cron/3-minutes-run-interval/route": "app/api/cron/3-minutes-run-interval/route.js"
+}

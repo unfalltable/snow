@@ -1,0 +1,3 @@
+{
+  "/api/cron/20-seconds-metrics-interval/route": "app/api/cron/20-seconds-metrics-interval/route.js"
+}

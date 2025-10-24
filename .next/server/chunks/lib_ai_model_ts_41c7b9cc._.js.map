@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///D:/open-nof1.ai/lib/ai/model.ts"],"sourcesContent":["import { createDeepSeek } from \"@ai-sdk/deepseek\";\r\nimport { createOpenRouter } from \"@openrouter/ai-sdk-provider\";\r\n\r\nconst deepseekModel = createDeepSeek({\r\n  apiKey: process.env.DEEPSEEK_API_KEY,\r\n  baseURL: \"https://api.deepseek.com\",\r\n});\r\n\r\nconst openrouter = createOpenRouter({\r\n  apiKey: process.env.OPENROUTER_API_KEY,\r\n});\r\n\r\nexport const deepseekv31 = openrouter(\"deepseek/deepseek-v3.2-exp\");\r\n\r\nexport const deepseekR1 = deepseekModel(\"deepseek-chat\");\r\n\r\nexport const deepseek = deepseekModel(\"deepseek-chat\");\r\n\r\nexport const deepseekThinking = deepseekModel(\"deepseek-reasoner\");\r\n"],"names":[],"mappings":";;;;;;;;;;AAAA;AACA;;;AAEA,MAAM,gBAAgB,IAAA,6KAAc,EAAC;IACnC,QAAQ,QAAQ,GAAG,CAAC,gBAAgB;IACpC,SAAS;AACX;AAEA,MAAM,aAAa,IAAA,6LAAgB,EAAC;IAClC,QAAQ,QAAQ,GAAG,CAAC,kBAAkB;AACxC;AAEO,MAAM,cAAc,WAAW;AAE/B,MAAM,aAAa,cAAc;AAEjC,MAAM,WAAW,cAAc;AAE/B,MAAM,mBAAmB,cAAc","debugId":null}}]
+}

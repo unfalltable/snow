@@ -1,0 +1,7 @@
+{
+  "/api/cron/20-seconds-metrics-interval/route": "app/api/cron/20-seconds-metrics-interval/route.js",
+  "/api/cron/3-minutes-run-interval/route": "app/api/cron/3-minutes-run-interval/route.js",
+  "/api/metrics/route": "app/api/metrics/route.js",
+  "/api/model/chat/route": "app/api/model/chat/route.js",
+  "/api/pricing/route": "app/api/pricing/route.js"
+}
